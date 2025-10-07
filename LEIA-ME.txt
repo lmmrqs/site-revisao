@@ -1,0 +1,5 @@
+1) Quais são as cores padrão RGB e CMYK?
+R: Do RGB são azul, vermelho e verde e do CMYK são ciano, magenta, amarelo e preto.
+
+2) O que é um Pixel? 
+R: É a menor unidade que forma uma imagem digital, sendo um pequeno ponto ou quadrado que representa uma única cor em uma tela.
